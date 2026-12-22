@@ -12,8 +12,8 @@ const PRECACHE_URLS = [
   "./assets/alfama-sunset-gvnrGF8h.webp",
   "./assets/lis-t1-arrivals-B_1IcUWd.svg",
   "./assets/lis-airport-overview-D_XdQvbX.svg",
-  "./assets/index-DImHIY2q.css",
-  "./assets/index-oHmZqMlH.js"
+  "./assets/index-Qd5Q-NHC.css",
+  "./assets/index-DeCCJySr.js"
 ];
 
 self.addEventListener('install', (event) => {
