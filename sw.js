@@ -13,7 +13,7 @@ const PRECACHE_URLS = [
   "./assets/lis-t1-arrivals-B_1IcUWd.svg",
   "./assets/lis-airport-overview-D_XdQvbX.svg",
   "./assets/index-DImHIY2q.css",
-  "./assets/index-CqwoGsS3.js"
+  "./assets/index-oHmZqMlH.js"
 ];
 
 self.addEventListener('install', (event) => {
