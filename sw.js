@@ -1,5 +1,5 @@
-/* Auto-generated offline service worker for Hannah's Lisbon Guide (1.0.5) */
-const CACHE_NAME = "lisbon-guidebook-1.0.5";
+/* Auto-generated offline service worker for Hannah's Lisbon Guide (1.0.6) */
+const CACHE_NAME = "lisbon-guidebook-1.0.6";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -14,7 +14,7 @@ const PRECACHE_URLS = [
   "./assets/lis-t1-arrivals-B_1IcUWd.svg",
   "./assets/lis-airport-overview-D_XdQvbX.svg",
   "./assets/index-Mzo0J_qj.css",
-  "./assets/index-BTl8-kAb.js"
+  "./assets/index-Bxj2aq-g.js"
 ];
 
 self.addEventListener('install', (event) => {
